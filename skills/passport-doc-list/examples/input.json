@@ -1,0 +1,13 @@
+{
+  "allowed": [
+    "passport book",
+    "photo",
+    "appointment page",
+    "payment receipt"
+  ],
+  "picked": [
+    "passport book",
+    "photo",
+    "appointment page"
+  ]
+}
